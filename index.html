@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#0b0b12">
+  <title>NFT Simulator</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">N</div>
+      <div><div class="brand-name">NFT <span>SIMULATOR</span></div><div class="brand-sub">COLLECT • UPGRADE • RANK UP</div></div>
+      <div class="avatar" id="avatar">N</div>
+    </header>
+
+    <main>
+      <section class="hero panel">
+        <div class="eyebrow">YOUR COLLECTION EMPIRE</div>
+        <div class="hero-row">
+          <div><div class="muted small">ТВОЙ УРОВЕНЬ</div><div class="level" id="level">LVL 1</div></div>
+          <div class="xp-wrap"><div class="xp-label"><span>ОПЫТ</span><span id="xpText">0 / 250 XP</span></div><div class="xp-track"><div id="xpBar"></div></div></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="stat-icon">◈</span><div><b id="coins">1 000</b><small>COINS</small></div></div>
+          <div class="stat"><span class="stat-icon">▧</span><div><b id="nftCount">0</b><small>ПОДАРКОВ</small></div></div>
+        </div>
+      </section>
+
+      <nav class="tabs">
+        <button class="tab active" data-tab="market">МАРКЕТ</button>
+        <button class="tab" data-tab="inventory">МОИ NFT</button>
+        <button class="tab" data-tab="rating">РЕЙТИНГ</button>
+      </nav>
+
+      <section id="market" class="view active">
+        <div class="section-heading"><div><div class="eyebrow">DISCOVER ITEMS</div><h2>Маркет подарков</h2></div><span class="live-dot">LIVE</span></div>
+        <div class="gift-grid" id="marketGrid"></div>
+      </section>
+
+      <section id="inventory" class="view">
+        <div class="section-heading"><div><div class="eyebrow">YOUR ASSETS</div><h2>Моя коллекция</h2></div></div>
+        <div class="gift-grid" id="inventoryGrid"></div>
+      </section>
+
+      <section id="rating" class="view">
+        <div class="section-heading"><div><div class="eyebrow">GLOBAL PLAYERS</div><h2>Таблица лидеров</h2></div><span class="top-pill">TOP 100</span></div>
+        <div class="leaderboard panel" id="leaderboard"></div>
+      </section>
+
+      <section class="daily panel">
+        <div class="daily-icon">✦</div><div class="daily-copy"><b>Ежедневная награда</b><small>Забирай +150 монет и +25 XP</small></div>
+        <button id="dailyBtn" class="claim-btn">ЗАБРАТЬ</button>
+      </section>
+    </main>
+    <footer> NFT SIMULATOR <span>•</span> ВИРТУАЛЬНАЯ ЭКОНОМИКА</footer>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
